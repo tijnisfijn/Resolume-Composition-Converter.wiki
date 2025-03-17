@@ -1,10 +1,19 @@
 # Future Roadmap
 
-This page outlines the planned future development for the Resolume Composition Converter.
+This page outlines potential future development ideas for the Resolume Composition Converter. As an open-source project, contributions from the community are welcome and encouraged!
 
-## AI-Powered Video Upscaling Integration
+## Potential Feature: AI-Powered Video Upscaling Integration
 
-Our major upcoming feature is the integration of AI-powered video upscaling capabilities. This will allow users to not only convert compositions between different resolutions but also enhance the quality of the media files using state-of-the-art AI upscaling techniques.
+One exciting possibility for the future is the integration of AI-powered video upscaling capabilities. This would allow users to not only convert compositions between different resolutions but also enhance the quality of the media files using state-of-the-art AI upscaling techniques.
+
+### How You Can Contribute
+
+If you're interested in contributing to this or any other feature, please feel free to:
+- Open an issue to discuss your ideas
+- Submit a pull request with your implementation
+- Share your expertise or suggestions
+
+The following roadmap is not a commitment from the original author but rather a collection of ideas that could be implemented by anyone in the community who is interested.
 
 ### Phase 1: Foundations & Preparations
 
@@ -99,7 +108,7 @@ Our major upcoming feature is the integration of AI-powered video upscaling capa
 
 ## Recommended AI Upscaling Technologies
 
-Based on our research, we recommend the following technologies for integration:
+Based on research, these technologies could be good candidates for integration:
 
 ### Real-ESRGAN
 - Best quality upscaling with broad compatibility
@@ -121,15 +130,20 @@ Based on our research, we recommend the following technologies for integration:
 - Handles ProRes encoding directly
 - Works with external tools for DXV encoding
 
-## Implementation Timeline
-
-- **Q2 2025**: Phase 1 & 2 - Core AI upscaling functionality
-- **Q3 2025**: Phase 3 - UI integration and workflow improvements
-- **Q4 2025**: Phase 4 & 5 - Testing, optimization, and release
-
-## Other Planned Features
+## Other Potential Features
 
 - **Batch Processing**: Convert multiple compositions at once
 - **Custom Presets**: Save and load conversion settings
 - **Advanced Timing Controls**: More options for adjusting timing parameters
 - **Plugin System**: Allow third-party extensions for additional functionality
+
+## Get Involved!
+
+This is an open-source project, and your contributions are valuable! Whether you're a developer, designer, or user with ideas, there are many ways to help improve the Resolume Composition Converter.
+
+If you're interested in working on any of these features or have ideas of your own, please:
+1. Check the [Issues](https://github.com/tijnisfijn/Resolume-Composition-Converter/issues) page
+2. Open a new issue to discuss your idea
+3. Fork the repository and submit a pull request
+
+Together, we can make this tool even more powerful and useful for the Resolume community!

@@ -32,32 +32,32 @@ The Resolume Composition Converter eliminates this tedious process by automatica
 ## Detailed Use Cases
 
 ### Use Case 1: Upgrading from Delivery Formats to Optimized Playback Formats
-**Scenario:** A VJ receives content from a client in standard MP4 format but needs to use DXV codec for optimal Resolume performance.
+**Scenario:** A VJ receives content from a client in standard MP4 format but needs to use MOV codec for optimal Resolume performance.
 **Process:**
-1. Convert all MP4 files to DXV format using Resolume Alley
-2. Place DXV files in a new folder
+1. Convert all MP4 files to MOV format using Resolume Alley
+2. Place MOV files in a new folder
 3. Launch the Resolume Composition Converter
 4. Select the original composition file (.avc)
 5. Set the input resolution to match the original (e.g., 1920x1080)
 6. Set the output resolution to the same value (1920x1080) to maintain dimensions
 7. Set both input and output frame rates to match the original (e.g., 30 fps)
 8. Specify the old media folder containing MP4 files
-9. Specify the new media folder containing DXV files
+9. Specify the new media folder containing MOV files
 10. Check the "Ignore file extensions" option
 11. Click "Convert Composition"
-12. The composition now references the DXV files instead of MP4 files, maintaining all timing and effects
+12. The composition now references the MOV files instead of MP4 files, maintaining all timing and effects
 
 ### Use Case 2: Transitioning Between Different Compression Methods While Upgrading Resolution
-**Scenario:** An artist wants to switch from HAP codec files to DXV while also upgrading from HD to 4K.
+**Scenario:** An artist wants to switch from HAP codec files to MOV while also upgrading from HD to 4K.
 **Process:**
-1. Convert all .HAP.MOV files to 4K .DXV files
+1. Convert all .HAP.MOV files to 4K .MOV files
 2. Launch the Resolume Composition Converter
 3. Select the original composition file (.avc)
 4. Set the input resolution to the original HD size (1920x1080)
 5. Set the output resolution to 4K (3840x2160)
 6. Keep the frame rate the same for both input and output (e.g., 60 fps)
 7. Specify the old media folder with HAP files
-8. Specify the new media folder with 4K DXV files
+8. Specify the new media folder with 4K MOV files
 9. Check the "Ignore file extensions" option
 10. Click "Convert Composition"
 11. All clips maintain their positions, effects, and timing while using the new codec and higher resolution

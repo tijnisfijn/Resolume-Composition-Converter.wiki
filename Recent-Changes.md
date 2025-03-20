@@ -50,6 +50,15 @@ We've improved the image handling in the application:
 - Square images now remain square, wide images remain wide, etc.
 - Improved documentation with a new 'Image Files' section in the user manual
 
+## Media Format Conversion (March 2025)
+
+We've added a new feature to replace media files with different formats:
+
+- Added the ability to replace media files with different formats (e.g., .MP4 with .DXV) while keeping the same base filename
+- Implemented a "Ignore file extensions" checkbox in the UI to enable this feature
+- Updated the documentation with examples and usage instructions
+- This feature is particularly useful for upgrading from delivery formats to playback-optimized formats
+
 ## Community Standards (March 2025)
 
 We've added all the recommended GitHub community standards:

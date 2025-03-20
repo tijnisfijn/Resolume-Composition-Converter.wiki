@@ -23,11 +23,11 @@ The following roadmap is not a commitment from the original author but rather a 
 - Ensure cross-platform support (Windows, macOS, Linux)
 - Add GPU acceleration with CPU fallback
 
-#### FFmpeg & Format Handling
-- Integrate or update existing FFmpeg usage for:
-  - Decoding ProRes, DXV, or other input formats
-  - Encoding to ProRes as an intermediate step
-  - Optional automatic calling of Resolume Alley for DXV encoding
+#### Advanced Media Processing
+- Enhance media processing capabilities:
+  - Add batch processing for media files
+  - Implement automatic quality enhancement
+  - Support for more specialized formats
 
 #### Composition Parsing Updates
 - Enhance the existing composition-upscaling script to detect all media files
@@ -136,6 +136,7 @@ Based on research, these technologies could be good candidates for integration:
 - **Custom Presets**: Save and load conversion settings
 - **Advanced Timing Controls**: More options for adjusting timing parameters
 - **Plugin System**: Allow third-party extensions for additional functionality
+- **Enhanced Format Conversion**: Build on the existing media format conversion feature with more advanced options and batch processing
 
 ## Get Involved!
 

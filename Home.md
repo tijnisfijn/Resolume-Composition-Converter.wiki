@@ -4,7 +4,7 @@ Welcome to the Resolume Composition Converter wiki! This wiki provides documenta
 
 ## About the Project
 
-Resolume Composition Converter is a desktop application for converting Resolume Arena composition files (.avc) between different resolutions and frame rates. It automatically adjusts all parameters while preserving timing and composition names.
+Resolume Composition Converter is a desktop application for converting Resolume Arena composition files (.avc) between different resolutions and frame rates. It automatically adjusts all parameters while preserving timing and composition names. Now with media format conversion: replace media files with different formats (e.g., .MP4 with .DXV) while keeping the same base filename.
 
 ## Key Features
 
@@ -12,6 +12,7 @@ Resolume Composition Converter is a desktop application for converting Resolume 
 - Adjust frame rates while preserving timing
 - Maintain composition names and structure
 - Support for various media types (videos and images)
+- Replace media files with different formats (e.g., .MP4 with .DXV)
 - Preserve aspect ratio for different image formats (.jpg, .jpeg, .png, .gif, .bmp, .tiff, .webp)
 - Simple and intuitive user interface
 

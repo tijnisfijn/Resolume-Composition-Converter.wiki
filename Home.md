@@ -19,6 +19,7 @@ Resolume Composition Converter is a desktop application for converting Resolume 
 ## Wiki Pages
 
 - [Home](Home) - This page
+- [Use Cases](Use-Cases) - Detailed examples of how to use the application
 - [Recent Changes](Recent-Changes) - Overview of recent repository changes
 - [Future Roadmap](Future-Roadmap) - Plans for future development
 - [Building from Source](Building-from-Source) - Instructions for building the application from source
